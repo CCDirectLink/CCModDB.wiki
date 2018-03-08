@@ -66,7 +66,7 @@ Containing Objects:
 | "name"         | String         | Yes      | Page name/type                    |
 | "url"          | String         | Yes      | Page url                          |
 
-# Isntall-dir Object
+# Install-dir Object
 
 Use the key `any` to definie an install dir for all Systems. Use the system String (based on `process.platform`). A matching system will always override `any`.
 
